@@ -4,3 +4,4 @@ My top 5 learnings
 3. Git initialization 
 4. Branch creation and management 
 5. GitHub workflow 
+Internship assignment completed successfully 
